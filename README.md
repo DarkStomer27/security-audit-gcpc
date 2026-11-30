@@ -1,6 +1,6 @@
 # Botium Toys Security Audit Report
 
-This report documents my security audit exercise for Botium Toys, completed as part of a Google course on Coursera.
+This report documents my security audit exercise for Botium Toys. This activity focuses on performing a security audit with a control and compliance checklist by reviewing the scope, goals and risk assessment report provide by the manager of the company.
 
 ## Scenario
 
