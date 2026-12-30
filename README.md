@@ -3,7 +3,7 @@
 ## 1. Overview 
 This report documents my security audit exercise for Botium Toys. This activity focuses on performing a security audit with a control and compliance checklist by reviewing the scope, goals and risk assessment report provide by the manager of the company.
 
-## 2. Goals
+## 2. Goal
 The goal of this activity is to understand how to conduct an internal security audit, ensure security checks are made, monitor for treats, risk or vulnerabilities that can affect an organization's business continuity and its critical assets.
 
 ## 3. Scenario
